@@ -1,0 +1,232 @@
+GPU is available
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+
+RESULTS ON ORIGINAL DATA AND GROUND TRUTH LABELS
+Test Accuracy: 75.84%
+F1 Score: 0.76
+Confusion Matrix:
+[[1122  562]
+ [ 255 1442]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.81      0.67      0.73      1684
+           1       0.72      0.85      0.78      1697
+
+    accuracy                           0.76      3381
+   macro avg       0.77      0.76      0.76      3381
+weighted avg       0.77      0.76      0.76      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.0)
+Test Accuracy: 51.35%
+F1 Score: 0.39
+Confusion Matrix:
+[[1626   58]
+ [1587  110]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.66      1684
+           1       0.65      0.06      0.12      1697
+
+    accuracy                           0.51      3381
+   macro avg       0.58      0.52      0.39      3381
+weighted avg       0.58      0.51      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.01)
+Test Accuracy: 51.38%
+F1 Score: 0.39
+Confusion Matrix:
+[[1626   58]
+ [1586  111]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.66      1684
+           1       0.66      0.07      0.12      1697
+
+    accuracy                           0.51      3381
+   macro avg       0.58      0.52      0.39      3381
+weighted avg       0.58      0.51      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.02)
+Test Accuracy: 51.40%
+F1 Score: 0.39
+Confusion Matrix:
+[[1627   57]
+ [1586  111]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.66      1684
+           1       0.66      0.07      0.12      1697
+
+    accuracy                           0.51      3381
+   macro avg       0.58      0.52      0.39      3381
+weighted avg       0.58      0.51      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.03)
+Test Accuracy: 51.52%
+F1 Score: 0.39
+Confusion Matrix:
+[[1626   58]
+ [1581  116]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.66      1684
+           1       0.67      0.07      0.12      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.59      0.52      0.39      3381
+weighted avg       0.59      0.52      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.04)
+Test Accuracy: 51.52%
+F1 Score: 0.39
+Confusion Matrix:
+[[1627   57]
+ [1582  115]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.67      0.07      0.12      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.59      0.52      0.39      3381
+weighted avg       0.59      0.52      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.05)
+Test Accuracy: 51.58%
+F1 Score: 0.39
+Confusion Matrix:
+[[1627   57]
+ [1580  117]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.67      0.07      0.13      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.59      0.52      0.40      3381
+weighted avg       0.59      0.52      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.06)
+Test Accuracy: 51.61%
+F1 Score: 0.39
+Confusion Matrix:
+[[1627   57]
+ [1579  118]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.67      0.07      0.13      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.59      0.52      0.40      3381
+weighted avg       0.59      0.52      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.07)
+Test Accuracy: 51.61%
+F1 Score: 0.39
+Confusion Matrix:
+[[1628   56]
+ [1580  117]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.68      0.07      0.13      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.59      0.52      0.40      3381
+weighted avg       0.59      0.52      0.39      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.08)
+Test Accuracy: 51.67%
+F1 Score: 0.40
+Confusion Matrix:
+[[1628   56]
+ [1578  119]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.68      0.07      0.13      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.59      0.52      0.40      3381
+weighted avg       0.59      0.52      0.40      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.09)
+Test Accuracy: 51.76%
+F1 Score: 0.40
+Confusion Matrix:
+[[1627   57]
+ [1574  123]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.68      0.07      0.13      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.60      0.52      0.40      3381
+weighted avg       0.60      0.52      0.40      3381
+
+Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1141])
+X_test_adv shape: torch.Size([3381, 1200, 1])
+
+RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.1)
+Test Accuracy: 51.82%
+F1 Score: 0.40
+Confusion Matrix:
+[[1629   55]
+ [1574  123]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.51      0.97      0.67      1684
+           1       0.69      0.07      0.13      1697
+
+    accuracy                           0.52      3381
+   macro avg       0.60      0.52      0.40      3381
+weighted avg       0.60      0.52      0.40      3381
+
+LSTM-FCN defended accuracy: 75.84%
+Best epsilon range percentage: 0.0 with defended LSTM-FCN accuracy: 51.35%
+Accuracies for all epsilons: [51.35, 51.38, 51.4, 51.52, 51.52, 51.58, 51.61, 51.61, 51.67, 51.76, 51.82]
+Accuracies for all epsilons: [75.84, 51.38, 51.4, 51.52, 51.52, 51.58, 51.61, 51.61, 51.67, 51.76, 51.82]

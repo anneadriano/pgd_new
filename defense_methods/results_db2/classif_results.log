@@ -1,0 +1,125 @@
+GPU is available
+torch.Size([16904, 1200, 1])
+torch.Size([16904, 1200, 1])
+Applying wavelet filtering with db2 wavelet
+Train Data Shape: torch.Size([13523, 1200, 1])
+Val Data Shape: torch.Size([3381, 1200, 1])
+Test Data Shape: torch.Size([16904, 1200, 1])
+*******************************
+Batch Size: 256
+Input Dim: 1
+Hidden Dim: 64
+LSTM Layers: 4
+Output Dim: 2
+Num Epochs: 1000
+Learning Rate: 0.01
+LSTM Dropout: 0.8
+Batch Norm Momentum: 0.8
+*******************************
+*****
+TRAINING
+*****
+Epoch:   1. Train Loss: 0.6800. Train Acc: 58.07%. Val Loss: 0.6757. Val Acc: 55.19%
+Epoch 1 best model saved with val loss: 67.57%; and val acc: 55.19%
+Epoch:   2. Train Loss: 0.6618. Train Acc: 59.64%. Val Loss: 0.6624. Val Acc: 56.64%
+Epoch 2 best model saved with val loss: 66.24%; and val acc: 56.64%
+Epoch:   3. Train Loss: 0.6479. Train Acc: 61.72%. Val Loss: 0.6612. Val Acc: 60.87%
+Epoch 3 best model saved with val loss: 66.12%; and val acc: 60.87%
+Epoch:   4. Train Loss: 0.6350. Train Acc: 64.07%. Val Loss: 0.6333. Val Acc: 63.83%
+Epoch 4 best model saved with val loss: 63.33%; and val acc: 63.83%
+Epoch:   5. Train Loss: 0.6345. Train Acc: 63.99%. Val Loss: 0.6537. Val Acc: 58.21%
+Epoch:   7. Train Loss: 0.6227. Train Acc: 64.97%. Val Loss: 0.6306. Val Acc: 62.38%
+Epoch 7 best model saved with val loss: 63.06%; and val acc: 62.38%
+Epoch:  10. Train Loss: 0.6078. Train Acc: 66.59%. Val Loss: 0.6205. Val Acc: 64.57%
+Epoch:  10. Train Loss: 0.6078. Train Acc: 66.59%. Val Loss: 0.6205. Val Acc: 64.57%
+Epoch 10 best model saved with val loss: 62.05%; and val acc: 64.57%
+Epoch:  11. Train Loss: 0.6061. Train Acc: 66.81%. Val Loss: 0.6105. Val Acc: 66.22%
+Epoch 11 best model saved with val loss: 61.05%; and val acc: 66.22%
+Epoch:  12. Train Loss: 0.6003. Train Acc: 67.53%. Val Loss: 0.6048. Val Acc: 67.76%
+Epoch 12 best model saved with val loss: 60.48%; and val acc: 67.76%
+Epoch:  15. Train Loss: 0.5961. Train Acc: 67.68%. Val Loss: 0.6169. Val Acc: 67.85%
+Epoch:  16. Train Loss: 0.5903. Train Acc: 68.52%. Val Loss: 0.5898. Val Acc: 68.47%
+Epoch 16 best model saved with val loss: 58.98%; and val acc: 68.47%
+Epoch:  18. Train Loss: 0.5827. Train Acc: 69.02%. Val Loss: 0.5840. Val Acc: 68.38%
+Epoch 18 best model saved with val loss: 58.40%; and val acc: 68.38%
+Epoch:  20. Train Loss: 0.5817. Train Acc: 69.83%. Val Loss: 0.5810. Val Acc: 67.79%
+Epoch:  20. Train Loss: 0.5817. Train Acc: 69.83%. Val Loss: 0.5810. Val Acc: 67.79%
+Epoch 20 best model saved with val loss: 58.10%; and val acc: 67.79%
+Epoch:  22. Train Loss: 0.5802. Train Acc: 69.40%. Val Loss: 0.5806. Val Acc: 67.41%
+Epoch 22 best model saved with val loss: 58.06%; and val acc: 67.41%
+Epoch:  24. Train Loss: 0.5648. Train Acc: 70.89%. Val Loss: 0.5733. Val Acc: 69.15%
+Epoch 24 best model saved with val loss: 57.33%; and val acc: 69.15%
+Epoch:  25. Train Loss: 0.5629. Train Acc: 70.98%. Val Loss: 0.5799. Val Acc: 67.29%
+Epoch:  29. Train Loss: 0.5584. Train Acc: 71.06%. Val Loss: 0.5651. Val Acc: 70.25%
+Epoch 29 best model saved with val loss: 56.51%; and val acc: 70.25%
+Epoch:  30. Train Loss: 0.5571. Train Acc: 71.20%. Val Loss: 0.5583. Val Acc: 69.51%
+Epoch:  30. Train Loss: 0.5571. Train Acc: 71.20%. Val Loss: 0.5583. Val Acc: 69.51%
+Epoch 30 best model saved with val loss: 55.83%; and val acc: 69.51%
+Epoch:  35. Train Loss: 0.5546. Train Acc: 71.15%. Val Loss: 0.5622. Val Acc: 70.04%
+Epoch:  39. Train Loss: 0.5521. Train Acc: 71.32%. Val Loss: 0.5565. Val Acc: 70.60%
+Epoch 39 best model saved with val loss: 55.65%; and val acc: 70.60%
+Epoch:  40. Train Loss: 0.5529. Train Acc: 71.10%. Val Loss: 0.5877. Val Acc: 67.91%
+Epoch:  42. Train Loss: 0.5488. Train Acc: 71.54%. Val Loss: 0.5516. Val Acc: 71.58%
+Epoch 42 best model saved with val loss: 55.16%; and val acc: 71.58%
+Epoch:  45. Train Loss: 0.5480. Train Acc: 71.54%. Val Loss: 0.5763. Val Acc: 69.74%
+Epoch:  50. Train Loss: 0.5658. Train Acc: 70.28%. Val Loss: 0.5642. Val Acc: 70.01%
+Epoch:  55. Train Loss: 0.5429. Train Acc: 71.76%. Val Loss: 0.5688. Val Acc: 69.68%
+Epoch:  60. Train Loss: 0.5444. Train Acc: 71.59%. Val Loss: 0.5575. Val Acc: 70.90%
+Epoch:  65. Train Loss: 0.5435. Train Acc: 71.88%. Val Loss: 0.5607. Val Acc: 70.69%
+Epoch:  70. Train Loss: 0.5494. Train Acc: 71.63%. Val Loss: 0.5686. Val Acc: 70.69%
+Epoch:  71. Train Loss: 0.5417. Train Acc: 72.20%. Val Loss: 0.5501. Val Acc: 71.37%
+Epoch 71 best model saved with val loss: 55.01%; and val acc: 71.37%
+Epoch:  75. Train Loss: 0.5436. Train Acc: 72.04%. Val Loss: 0.5594. Val Acc: 70.60%
+Epoch:  77. Train Loss: 0.5406. Train Acc: 72.38%. Val Loss: 0.5497. Val Acc: 70.98%
+Epoch 77 best model saved with val loss: 54.97%; and val acc: 70.98%
+Epoch:  80. Train Loss: 0.5397. Train Acc: 72.42%. Val Loss: 0.5734. Val Acc: 68.71%
+Epoch:  85. Train Loss: 0.5289. Train Acc: 73.25%. Val Loss: 0.5569. Val Acc: 70.84%
+Epoch:  90. Train Loss: 0.5321. Train Acc: 72.86%. Val Loss: 0.5452. Val Acc: 72.11%
+Epoch:  90. Train Loss: 0.5321. Train Acc: 72.86%. Val Loss: 0.5452. Val Acc: 72.11%
+Epoch 90 best model saved with val loss: 54.52%; and val acc: 72.11%
+Epoch:  95. Train Loss: 0.5371. Train Acc: 72.02%. Val Loss: 0.5568. Val Acc: 71.96%
+Epoch: 100. Train Loss: 0.5317. Train Acc: 72.90%. Val Loss: 0.5689. Val Acc: 70.22%
+Epoch: 104. Train Loss: 0.5263. Train Acc: 73.27%. Val Loss: 0.5419. Val Acc: 72.52%
+Epoch 104 best model saved with val loss: 54.19%; and val acc: 72.52%
+Epoch: 105. Train Loss: 0.5289. Train Acc: 72.91%. Val Loss: 0.5635. Val Acc: 71.64%
+Epoch: 110. Train Loss: 0.5232. Train Acc: 73.67%. Val Loss: 0.5485. Val Acc: 72.46%
+Epoch: 115. Train Loss: 0.5244. Train Acc: 73.41%. Val Loss: 0.5571. Val Acc: 71.13%
+Epoch: 120. Train Loss: 0.5188. Train Acc: 73.91%. Val Loss: 0.5532. Val Acc: 72.05%
+Epoch: 125. Train Loss: 0.5207. Train Acc: 73.65%. Val Loss: 0.5506. Val Acc: 71.72%
+Epoch: 130. Train Loss: 0.5160. Train Acc: 74.17%. Val Loss: 0.5495. Val Acc: 72.52%
+Epoch: 135. Train Loss: 0.5095. Train Acc: 74.47%. Val Loss: 0.5462. Val Acc: 72.73%
+Epoch: 139. Train Loss: 0.5142. Train Acc: 74.13%. Val Loss: 0.5411. Val Acc: 72.94%
+Epoch 139 best model saved with val loss: 54.11%; and val acc: 72.94%
+Epoch: 140. Train Loss: 0.5113. Train Acc: 75.05%. Val Loss: 0.5530. Val Acc: 72.85%
+Epoch: 145. Train Loss: 0.5062. Train Acc: 74.84%. Val Loss: 0.5455. Val Acc: 72.67%
+Epoch: 150. Train Loss: 0.5111. Train Acc: 74.45%. Val Loss: 0.5526. Val Acc: 71.72%
+Epoch: 155. Train Loss: 0.5081. Train Acc: 74.55%. Val Loss: 0.5574. Val Acc: 72.38%
+Epoch: 156. Train Loss: 0.5076. Train Acc: 74.59%. Val Loss: 0.5384. Val Acc: 73.06%
+Epoch 156 best model saved with val loss: 53.84%; and val acc: 73.06%
+Epoch: 160. Train Loss: 0.4994. Train Acc: 75.18%. Val Loss: 0.5450. Val Acc: 72.26%
+Epoch: 165. Train Loss: 0.4984. Train Acc: 75.27%. Val Loss: 0.5598. Val Acc: 70.93%
+Epoch: 170. Train Loss: 0.4972. Train Acc: 75.52%. Val Loss: 0.5499. Val Acc: 71.69%
+Epoch: 175. Train Loss: 0.4972. Train Acc: 75.40%. Val Loss: 0.5508. Val Acc: 73.23%
+Epoch: 180. Train Loss: 0.4859. Train Acc: 76.02%. Val Loss: 0.5604. Val Acc: 72.38%
+Epoch: 185. Train Loss: 0.4852. Train Acc: 75.98%. Val Loss: 0.5507. Val Acc: 72.05%
+Epoch: 190. Train Loss: 0.4805. Train Acc: 76.28%. Val Loss: 0.5540. Val Acc: 72.26%
+Epoch: 195. Train Loss: 0.4829. Train Acc: 76.21%. Val Loss: 0.5611. Val Acc: 72.14%
+Epoch: 200. Train Loss: 0.4715. Train Acc: 77.03%. Val Loss: 0.5600. Val Acc: 71.13%
+Reducing learning rate from 0.010000 to 0.007937
+Epoch: 205. Train Loss: 0.4583. Train Acc: 77.79%. Val Loss: 0.5602. Val Acc: 72.02%
+Early stopping on epoch 206
+Test Accuracy: 73.20%
+F1 Score: 0.73
+Confusion Matrix:
+[[5238 3197]
+ [1334 7135]]
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.80      0.62      0.70      8435
+           1       0.69      0.84      0.76      8469
+
+    accuracy                           0.73     16904
+   macro avg       0.74      0.73      0.73     16904
+weighted avg       0.74      0.73      0.73     16904
+
