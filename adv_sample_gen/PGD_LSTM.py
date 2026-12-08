@@ -5,7 +5,7 @@ for evaluating the surrogate model.
 
 Generates adversarial samples using iterative PGD, saves them for evaluation on
 the LSTM-FCN model, and evaluates the LSTM surrogate on each adversarial set.
-python adv_sample_gen/PGD_LSTM.py 2>&1 | tee adv_sample_gen/model_type/PGD_LSTM.log
+python adv_sample_gen/PGD_LSTM.py 2>&1 | tee adv_sample_gen/defended_30/PGD_LSTM.log
 
 """
 
@@ -159,8 +159,8 @@ def save_confMatrix(matrix, plot_location, epsilon):
 
 device = set_device()
 
-model_type = "undefended"
-window_size = "haar"
+model_type = "defended"
+window_size = 30
 
 # PGD-specific parameter
 num_iter = 25

@@ -35,11 +35,12 @@ def plot_accs(epsilons, plot_data, plot_type, save_file):
     # Plotting
     for label in plot_labels:
         entry = plot_dict[label]
-        plt.plot(epsilons, entry['data'] * 100, marker='o', label=label, color=entry['color'])
+        plt.plot(epsilons, entry['data'], marker='o', label=label, color=entry['color'])
 
     plt.title(f'PGD Performance on Surrogates ({plot_type} Models)')
     plt.xlabel("Perturbation Strength")
     plt.ylabel("Accuracy (%)")
+    plt.ylim(0, 100)
     plt.yticks(np.arange(0, 101, 10))
     plt.xticks(epsilons, [f"{eps:.2f}" for eps in epsilons])
     plt.legend(loc='lower left')
@@ -52,30 +53,32 @@ def plot_accs(epsilons, plot_data, plot_type, save_file):
 
 epsilons = [0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1]
 
-model_def = 'Undef' # 'Undef.', 'MAF', 'WF'
-save_file = f'/home/anne/scripts/pgd/figures/surr_acc_plots/surrAccs_{model_def}.png'
+model_def = 'WF' # 'Undef.', 'MAF', 'WF'
+save_file = f'/home/anne/scripts/IEEE_revisions/pgd_new/figures/surr_acc_plots/surrAccs_{model_def}.png'
 
 if model_def == 'Undef':
-    fcn_accs = np.array([0.92, 0.57, 0.4, 0.36, 0.31, 0.28, 0.24, 0.21, 0.19, 0.18, 0.17])
-    lstm_accs = np.array([0.81, 0.67, 0.55, 0.45, 0.4, 0.36, 0.33, 0.31, 0.3, 0.28, 0.26])
+    fcn_accs = np.array([75.07, 63.06, 47.23, 38.42, 34.84, 32.77, 31.65, 30.88, 30.46, 29.84, 29.64])
+    lstm_accs = np.array([75.07, 69.24, 59.57, 52.5, 47.91, 44.72, 42.41, 40.61, 39.16, 37.92, 37.27])
 
     accs = [fcn_accs, lstm_accs]
 
 
 else:
     if model_def == 'MAF':
-        fcn_accs_30 = np.array([0.87, 0.56, 0.34, 0.27, 0.23, 0.21, 0.2, 0.19, 0.18, 0.17, 0.17])
-        fcn_accs_60 = np.array([0.84, 0.64, 0.4, 0.26, 0.19, 0.17, 0.16, 0.15, 0.14, 0.14, 0.13])
-        lstm_accs_30 = np.array([0.77, 0.75, 0.73, 0.7, 0.67, 0.66, 0.63, 0.61, 0.6, 0.58, 0.55])
-        lstm_accs_60 = np.array([0.85, 0.83, 0.78, 0.73, 0.69, 0.64, 0.59, 0.54, 0.51, 0.47, 0.42])
+        fcn_accs_30 = np.array([76.01, 71.19, 65.84, 60.07, 56.88, 54.81, 53.21, 51.11, 49.45, 48.18, 47.0])
+        fcn_accs_60 = np.array([78.65, 75.01, 69.39, 64.51, 62.26, 60.19, 58.89, 57.05, 55.81, 54.6, 53.8])
+        lstm_accs_30 = np.array([76.01, 73.0, 68.62, 62.79, 57.88, 54.54, 52.17, 50.61, 49.42, 48.51, 48.15])
+        lstm_accs_60 = np.array([78.65, 74.89, 68.23, 62.88, 58.68, 55.28, 52.03, 49.51, 47.59, 46.29, 45.19]
+)
 
         accs = [fcn_accs_30, fcn_accs_60, lstm_accs_30, lstm_accs_60]
 
     elif model_def == 'WF':
-        fcn_accs_db2 = np.array([0.88, 0.6, 0.42, 0.35, 0.31, 0.28, 0.26, 0.25, 0.24, 0.22, 0.22])
-        fcn_accs_haar = np.array([0.89, 0.59, 0.38, 0.32, 0.28, 0.25, 0.24, 0.22, 0.21, 0.21, 0.2])
-        lstm_accs_db2 = np.array([0.75, 0.69, 0.64, 0.59, 0.54, 0.5, 0.47, 0.42, 0.42, 0.39, 0.36])
-        lstm_accs_haar = np.array([0.76, 0.73, 0.68, 0.64, 0.63, 0.59, 0.56, 0.52, 0.51, 0.48, 0.45])
+        fcn_accs_db2 = np.array([73.59, 66.08, 54.6, 47.59, 44.1, 42.35, 41.41, 40.67, 39.75, 38.98, 38.27])
+        fcn_accs_haar = np.array([74.42, 74.03, 74.09, 74.24, 73.77, 73.38, 73.11, 72.97, 72.55, 72.38, 72.05])
+        lstm_accs_db2 = np.array([73.59, 70.42, 61.58, 54.45, 49.75, 46.5, 45.16, 44.34, 43.36, 42.77, 42.06])
+        lstm_accs_haar = np.array([74.42, 74.12, 73.35, 73.35, 72.35, 72.08, 71.16, 70.33, 69.33, 68.12, 67.32]
+)
 
         accs = [fcn_accs_db2, fcn_accs_haar, lstm_accs_db2, lstm_accs_haar]
 

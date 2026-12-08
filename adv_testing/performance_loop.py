@@ -319,7 +319,7 @@ accs = []
 for eps_index, eps in enumerate(epsilons):
 
     if model_type == 'undefended':
-        Xtest_adv_path = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_sample_gen/{model_type}/results_{surrogate}/adv_samples{eps_index}_{surrogate}.pt' # this is the data that we are perturbing
+        Xtest_adv_path = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_sample_gen/{model_type}/results_{surrogate}/adv_samples{eps_index}_{surrogate}.pt'# this is the data that we are perturbing
         X_test_adv = torch.load(Xtest_adv_path, map_location='cpu').float()
         X_test_adv_eval = X_test_adv
 

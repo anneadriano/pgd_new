@@ -5,7 +5,7 @@ Labels of test set are the predictions from the target model assumed to be 'grou
 Generates adversarial samples using PGD attack
 Saves adversarial samples for evaluation on the LSTM-FCN model
 Runs the FCN surrogate model on the adversarial samples
-python adv_sample_gen/PGD_FCN.py 2>&1 | tee adv_sample_gen/model_type/PGD_FCN.log
+python adv_sample_gen/PGD_FCN.py 2>&1 | tee adv_sample_gen/defended_30/PGD_FCN.log
 '''
 from torch.utils.data import DataLoader, Dataset
 import torch
@@ -152,8 +152,8 @@ device = set_device()
 #PGD parameters
 num_iter = 25
 
-model_type = 'undefended'
-window_size = 'haar'
+model_type = 'defended'
+window_size = 30
 
 if model_type == 'undefended':
     fcn_model_path = f'/home/anne/scripts/IEEE_revisions/fgsm_new/surrogate_models/undefended/results_fcn/fcn.pth'
@@ -271,6 +271,17 @@ for i, epsilon in enumerate(epsilons):
 
     # Save samples for every epsilon, including zero
     torch.save(adversarial_samples, results_location + f'adv_samples{i}_fcn.pt')
+    if epsilon == 0.0:
+        saved_path = results_location + f'adv_samples{i}_fcn.pt'
+        saved_data = torch.load(saved_path, map_location='cpu')
+
+        print("Loaded input from:", Xtest_path)
+        print("Saved output to:", saved_path)
+
+        print("Input matches saved output:",
+            torch.equal(X_test.cpu(), saved_data))
+
+        assert torch.equal(X_test.cpu(), saved_data)
     print(f"Saved adversarial samples for epsilon = {epsilon}.")
 
     # Save FCN predictions on adversarial samples

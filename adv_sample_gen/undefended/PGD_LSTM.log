@@ -5,23 +5,23 @@ Test Labels Shape: torch.Size([3381])
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.00
-Test Accuracy: 83.70%
-Weighted F1 Score: 0.8374
+Test Accuracy: 91.98%
+Weighted F1 Score: 0.9196
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[1367  138]
- [ 413 1463]]
+[[1116  153]
+ [ 118 1994]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.77      0.91      0.83      1505
-         ACT       0.91      0.78      0.84      1876
+       INACT       0.90      0.88      0.89      1269
+         ACT       0.93      0.94      0.94      2112
 
-    accuracy                           0.84      3381
-   macro avg       0.84      0.84      0.84      3381
-weighted avg       0.85      0.84      0.84      3381
+    accuracy                           0.92      3381
+   macro avg       0.92      0.91      0.91      3381
+weighted avg       0.92      0.92      0.92      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 551
+Original misclassified samples: 271
+Adversarial misclassified samples: 271
 Correct to Misclassified: 0
 Misclassified to Correct: 0
 Samples with no change in correctness: 3381
@@ -30,256 +30,256 @@ Samples with no change in correctness: 3381
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.01
-Test Accuracy: 67.17%
-Weighted F1 Score: 0.6710
+Test Accuracy: 61.02%
+Weighted F1 Score: 0.6135
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[1165  340]
- [ 770 1106]]
+[[ 676  593]
+ [ 725 1387]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.60      0.77      0.68      1505
-         ACT       0.76      0.59      0.67      1876
+       INACT       0.48      0.53      0.51      1269
+         ACT       0.70      0.66      0.68      2112
 
-    accuracy                           0.67      3381
-   macro avg       0.68      0.68      0.67      3381
-weighted avg       0.69      0.67      0.67      3381
+    accuracy                           0.61      3381
+   macro avg       0.59      0.59      0.59      3381
+weighted avg       0.62      0.61      0.61      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 1110
-Correct to Misclassified: 559
+Original misclassified samples: 271
+Adversarial misclassified samples: 1318
+Correct to Misclassified: 1047
 Misclassified to Correct: 0
-Samples with no change in correctness: 2822
+Samples with no change in correctness: 2334
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.02
-Test Accuracy: 51.23%
-Weighted F1 Score: 0.5113
+Test Accuracy: 44.51%
+Weighted F1 Score: 0.4531
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 893  612]
- [1037  839]]
+[[ 473  796]
+ [1080 1032]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.46      0.59      0.52      1505
-         ACT       0.58      0.45      0.50      1876
+       INACT       0.30      0.37      0.34      1269
+         ACT       0.56      0.49      0.52      2112
 
-    accuracy                           0.51      3381
-   macro avg       0.52      0.52      0.51      3381
-weighted avg       0.53      0.51      0.51      3381
+    accuracy                           0.45      3381
+   macro avg       0.43      0.43      0.43      3381
+weighted avg       0.47      0.45      0.45      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 1649
-Correct to Misclassified: 1098
+Original misclassified samples: 271
+Adversarial misclassified samples: 1876
+Correct to Misclassified: 1605
 Misclassified to Correct: 0
-Samples with no change in correctness: 2283
+Samples with no change in correctness: 1776
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.03
-Test Accuracy: 42.50%
-Weighted F1 Score: 0.4259
+Test Accuracy: 39.75%
+Weighted F1 Score: 0.4064
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 691  814]
- [1130  746]]
+[[ 403  866]
+ [1171  941]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.38      0.46      0.42      1505
-         ACT       0.48      0.40      0.43      1876
+       INACT       0.26      0.32      0.28      1269
+         ACT       0.52      0.45      0.48      2112
 
-    accuracy                           0.43      3381
-   macro avg       0.43      0.43      0.42      3381
-weighted avg       0.43      0.43      0.43      3381
+    accuracy                           0.40      3381
+   macro avg       0.39      0.38      0.38      3381
+weighted avg       0.42      0.40      0.41      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 1944
-Correct to Misclassified: 1393
+Original misclassified samples: 271
+Adversarial misclassified samples: 2037
+Correct to Misclassified: 1766
 Misclassified to Correct: 0
-Samples with no change in correctness: 1988
+Samples with no change in correctness: 1615
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.04
-Test Accuracy: 36.62%
-Weighted F1 Score: 0.3678
+Test Accuracy: 37.00%
+Weighted F1 Score: 0.3790
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 560  945]
- [1198  678]]
+[[ 347  922]
+ [1208  904]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.32      0.37      0.34      1505
-         ACT       0.42      0.36      0.39      1876
+       INACT       0.22      0.27      0.25      1269
+         ACT       0.50      0.43      0.46      2112
 
     accuracy                           0.37      3381
-   macro avg       0.37      0.37      0.37      3381
-weighted avg       0.37      0.37      0.37      3381
+   macro avg       0.36      0.35      0.35      3381
+weighted avg       0.39      0.37      0.38      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2143
-Correct to Misclassified: 1592
+Original misclassified samples: 271
+Adversarial misclassified samples: 2130
+Correct to Misclassified: 1859
 Misclassified to Correct: 0
-Samples with no change in correctness: 1789
+Samples with no change in correctness: 1522
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.05
-Test Accuracy: 33.48%
-Weighted F1 Score: 0.3367
+Test Accuracy: 35.31%
+Weighted F1 Score: 0.3623
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 495 1010]
- [1239  637]]
+[[ 316  953]
+ [1234  878]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.29      0.33      0.31      1505
-         ACT       0.39      0.34      0.36      1876
+       INACT       0.20      0.25      0.22      1269
+         ACT       0.48      0.42      0.45      2112
 
-    accuracy                           0.33      3381
+    accuracy                           0.35      3381
    macro avg       0.34      0.33      0.33      3381
-weighted avg       0.34      0.33      0.34      3381
+weighted avg       0.38      0.35      0.36      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2249
-Correct to Misclassified: 1698
+Original misclassified samples: 271
+Adversarial misclassified samples: 2187
+Correct to Misclassified: 1916
 Misclassified to Correct: 0
-Samples with no change in correctness: 1683
+Samples with no change in correctness: 1465
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.06
-Test Accuracy: 29.93%
-Weighted F1 Score: 0.3013
+Test Accuracy: 33.60%
+Weighted F1 Score: 0.3454
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 436 1069]
- [1300  576]]
+[[ 287  982]
+ [1263  849]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.25      0.29      0.27      1505
-         ACT       0.35      0.31      0.33      1876
+       INACT       0.19      0.23      0.20      1269
+         ACT       0.46      0.40      0.43      2112
 
-    accuracy                           0.30      3381
-   macro avg       0.30      0.30      0.30      3381
-weighted avg       0.31      0.30      0.30      3381
+    accuracy                           0.34      3381
+   macro avg       0.32      0.31      0.32      3381
+weighted avg       0.36      0.34      0.35      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2369
-Correct to Misclassified: 1818
+Original misclassified samples: 271
+Adversarial misclassified samples: 2245
+Correct to Misclassified: 1974
 Misclassified to Correct: 0
-Samples with no change in correctness: 1563
+Samples with no change in correctness: 1407
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.07
-Test Accuracy: 27.68%
-Weighted F1 Score: 0.2787
+Test Accuracy: 31.50%
+Weighted F1 Score: 0.3248
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 411 1094]
- [1351  525]]
+[[ 255 1014]
+ [1302  810]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.23      0.27      0.25      1505
-         ACT       0.32      0.28      0.30      1876
+       INACT       0.16      0.20      0.18      1269
+         ACT       0.44      0.38      0.41      2112
 
-    accuracy                           0.28      3381
-   macro avg       0.28      0.28      0.28      3381
-weighted avg       0.28      0.28      0.28      3381
+    accuracy                           0.31      3381
+   macro avg       0.30      0.29      0.30      3381
+weighted avg       0.34      0.31      0.32      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2445
-Correct to Misclassified: 1894
+Original misclassified samples: 271
+Adversarial misclassified samples: 2316
+Correct to Misclassified: 2045
 Misclassified to Correct: 0
-Samples with no change in correctness: 1487
+Samples with no change in correctness: 1336
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.08
-Test Accuracy: 25.20%
-Weighted F1 Score: 0.2539
+Test Accuracy: 29.43%
+Weighted F1 Score: 0.3047
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 371 1134]
- [1395  481]]
+[[ 229 1040]
+ [1346  766]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.21      0.25      0.23      1505
-         ACT       0.30      0.26      0.28      1876
+       INACT       0.15      0.18      0.16      1269
+         ACT       0.42      0.36      0.39      2112
 
-    accuracy                           0.25      3381
-   macro avg       0.25      0.25      0.25      3381
-weighted avg       0.26      0.25      0.25      3381
+    accuracy                           0.29      3381
+   macro avg       0.28      0.27      0.28      3381
+weighted avg       0.32      0.29      0.30      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2529
-Correct to Misclassified: 1978
+Original misclassified samples: 271
+Adversarial misclassified samples: 2386
+Correct to Misclassified: 2115
 Misclassified to Correct: 0
-Samples with no change in correctness: 1403
+Samples with no change in correctness: 1266
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.09
-Test Accuracy: 23.51%
-Weighted F1 Score: 0.2369
+Test Accuracy: 27.18%
+Weighted F1 Score: 0.2827
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 351 1154]
- [1432  444]]
+[[ 197 1072]
+ [1390  722]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.20      0.23      0.21      1505
-         ACT       0.28      0.24      0.26      1876
+       INACT       0.12      0.16      0.14      1269
+         ACT       0.40      0.34      0.37      2112
 
-    accuracy                           0.24      3381
-   macro avg       0.24      0.23      0.23      3381
-weighted avg       0.24      0.24      0.24      3381
+    accuracy                           0.27      3381
+   macro avg       0.26      0.25      0.25      3381
+weighted avg       0.30      0.27      0.28      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2586
-Correct to Misclassified: 2035
+Original misclassified samples: 271
+Adversarial misclassified samples: 2462
+Correct to Misclassified: 2191
 Misclassified to Correct: 0
-Samples with no change in correctness: 1346
+Samples with no change in correctness: 1190
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.10
-Test Accuracy: 21.53%
-Weighted F1 Score: 0.2168
+Test Accuracy: 25.67%
+Weighted F1 Score: 0.2681
 Confusion Matrix (rows=true, columns=predicted; INACT, ACT):
-[[ 327 1178]
- [1475  401]]
+[[ 184 1085]
+ [1428  684]]
 Classification Report:
               precision    recall  f1-score   support
 
-       INACT       0.18      0.22      0.20      1505
-         ACT       0.25      0.21      0.23      1876
+       INACT       0.11      0.14      0.13      1269
+         ACT       0.39      0.32      0.35      2112
 
-    accuracy                           0.22      3381
-   macro avg       0.22      0.22      0.21      3381
-weighted avg       0.22      0.22      0.22      3381
+    accuracy                           0.26      3381
+   macro avg       0.25      0.23      0.24      3381
+weighted avg       0.28      0.26      0.27      3381
 
-Original misclassified samples: 551
-Adversarial misclassified samples: 2653
-Correct to Misclassified: 2102
+Original misclassified samples: 271
+Adversarial misclassified samples: 2513
+Correct to Misclassified: 2242
 Misclassified to Correct: 0
-Samples with no change in correctness: 1279
+Samples with no change in correctness: 1139
 
 
 Total samples: 3381
 Epsilons: [0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1]
-Adversarial Accuracies: [0.837, 0.6717, 0.5123, 0.425, 0.3662, 0.3348, 0.2993, 0.2768, 0.252, 0.2351, 0.2153]
-Right to wrong: [0, 559, 1098, 1393, 1592, 1698, 1818, 1894, 1978, 2035, 2102]
+Adversarial Accuracies: [0.9198, 0.6102, 0.4451, 0.3975, 0.37, 0.3531, 0.336, 0.315, 0.2943, 0.2718, 0.2567]
+Right to wrong: [0, 1047, 1605, 1766, 1859, 1916, 1974, 2045, 2115, 2191, 2242]
 Wrong to right: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-Same: [3381, 2822, 2283, 1988, 1789, 1683, 1563, 1487, 1403, 1346, 1279]
+Same: [3381, 2334, 1776, 1615, 1522, 1465, 1407, 1336, 1266, 1190, 1139]

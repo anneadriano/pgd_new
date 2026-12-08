@@ -1,232 +1,276 @@
 GPU is available
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
+Run ID: 20261208T012042_612010Z; results: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/
 
 RESULTS ON ORIGINAL DATA AND GROUND TRUTH LABELS
-Test Accuracy: 73.77%
-F1 Score: 0.74
+Test Accuracy: 76.01%
+F1 Score: 0.76
 Confusion Matrix:
-[[1122  562]
- [ 325 1372]]
+[[1128  542]
+ [ 269 1442]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.78      0.67      0.72      1684
-           1       0.71      0.81      0.76      1697
+       INACT       0.81      0.68      0.74      1670
+         ACT       0.73      0.84      0.78      1711
 
-    accuracy                           0.74      3381
-   macro avg       0.74      0.74      0.74      3381
-weighted avg       0.74      0.74      0.74      3381
+    accuracy                           0.76      3381
+   macro avg       0.77      0.76      0.76      3381
+weighted avg       0.77      0.76      0.76      3381
 
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.0)
-Test Accuracy: 59.12%
-F1 Score: 0.58
+Test Accuracy: 76.01%
+F1 Score: 0.76
 Confusion Matrix:
-[[1324  360]
- [1022  675]]
+[[1128  542]
+ [ 269 1442]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.56      0.79      0.66      1684
-           1       0.65      0.40      0.49      1697
+       INACT       0.81      0.68      0.74      1670
+         ACT       0.73      0.84      0.78      1711
 
-    accuracy                           0.59      3381
-   macro avg       0.61      0.59      0.58      3381
-weighted avg       0.61      0.59      0.58      3381
+    accuracy                           0.76      3381
+   macro avg       0.77      0.76      0.76      3381
+weighted avg       0.77      0.76      0.76      3381
 
+INACT: 1128/1670 correct after perturbation; 1128/1670 correct before perturbation; 0 predictions changed.
+ACT: 1442/1711 correct after perturbation; 1442/1711 correct before perturbation; 0 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p00.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.01)
-Test Accuracy: 50.37%
-F1 Score: 0.48
+Test Accuracy: 71.19%
+F1 Score: 0.71
 Confusion Matrix:
-[[1207  477]
- [1201  496]]
+[[1049  621]
+ [ 353 1358]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.50      0.72      0.59      1684
-           1       0.51      0.29      0.37      1697
+       INACT       0.75      0.63      0.68      1670
+         ACT       0.69      0.79      0.74      1711
 
-    accuracy                           0.50      3381
-   macro avg       0.51      0.50      0.48      3381
-weighted avg       0.51      0.50      0.48      3381
+    accuracy                           0.71      3381
+   macro avg       0.72      0.71      0.71      3381
+weighted avg       0.72      0.71      0.71      3381
 
+INACT: 1049/1670 correct after perturbation; 1128/1670 correct before perturbation; 315 predictions changed.
+ACT: 1358/1711 correct after perturbation; 1442/1711 correct before perturbation; 334 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p01.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.02)
-Test Accuracy: 43.80%
-F1 Score: 0.42
+Test Accuracy: 65.84%
+F1 Score: 0.66
 Confusion Matrix:
-[[1064  620]
- [1280  417]]
+[[ 966  704]
+ [ 451 1260]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.45      0.63      0.53      1684
-           1       0.40      0.25      0.31      1697
+       INACT       0.68      0.58      0.63      1670
+         ACT       0.64      0.74      0.69      1711
 
-    accuracy                           0.44      3381
-   macro avg       0.43      0.44      0.42      3381
-weighted avg       0.43      0.44      0.42      3381
+    accuracy                           0.66      3381
+   macro avg       0.66      0.66      0.66      3381
+weighted avg       0.66      0.66      0.66      3381
 
+INACT: 966/1670 correct after perturbation; 1128/1670 correct before perturbation; 568 predictions changed.
+ACT: 1260/1711 correct after perturbation; 1442/1711 correct before perturbation; 554 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p02.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.03)
-Test Accuracy: 41.41%
-F1 Score: 0.40
+Test Accuracy: 60.07%
+F1 Score: 0.60
 Confusion Matrix:
-[[ 988  696]
- [1285  412]]
+[[ 909  761]
+ [ 589 1122]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.43      0.59      0.50      1684
-           1       0.37      0.24      0.29      1697
+       INACT       0.61      0.54      0.57      1670
+         ACT       0.60      0.66      0.62      1711
 
-    accuracy                           0.41      3381
-   macro avg       0.40      0.41      0.40      3381
-weighted avg       0.40      0.41      0.40      3381
+    accuracy                           0.60      3381
+   macro avg       0.60      0.60      0.60      3381
+weighted avg       0.60      0.60      0.60      3381
 
+INACT: 909/1670 correct after perturbation; 1128/1670 correct before perturbation; 699 predictions changed.
+ACT: 1122/1711 correct after perturbation; 1442/1711 correct before perturbation; 754 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p03.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.04)
-Test Accuracy: 39.78%
-F1 Score: 0.38
+Test Accuracy: 56.88%
+F1 Score: 0.57
 Confusion Matrix:
-[[ 926  758]
- [1278  419]]
+[[ 877  793]
+ [ 665 1046]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.42      0.55      0.48      1684
-           1       0.36      0.25      0.29      1697
+       INACT       0.57      0.53      0.55      1670
+         ACT       0.57      0.61      0.59      1711
 
-    accuracy                           0.40      3381
-   macro avg       0.39      0.40      0.38      3381
-weighted avg       0.39      0.40      0.38      3381
+    accuracy                           0.57      3381
+   macro avg       0.57      0.57      0.57      3381
+weighted avg       0.57      0.57      0.57      3381
 
+INACT: 877/1670 correct after perturbation; 1128/1670 correct before perturbation; 795 predictions changed.
+ACT: 1046/1711 correct after perturbation; 1442/1711 correct before perturbation; 852 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p04.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.05)
-Test Accuracy: 38.30%
-F1 Score: 0.37
+Test Accuracy: 54.81%
+F1 Score: 0.55
 Confusion Matrix:
-[[ 875  809]
- [1277  420]]
+[[870 800]
+ [728 983]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.41      0.52      0.46      1684
-           1       0.34      0.25      0.29      1697
+       INACT       0.54      0.52      0.53      1670
+         ACT       0.55      0.57      0.56      1711
 
-    accuracy                           0.38      3381
-   macro avg       0.37      0.38      0.37      3381
-weighted avg       0.37      0.38      0.37      3381
+    accuracy                           0.55      3381
+   macro avg       0.55      0.55      0.55      3381
+weighted avg       0.55      0.55      0.55      3381
 
+INACT: 870/1670 correct after perturbation; 1128/1670 correct before perturbation; 850 predictions changed.
+ACT: 983/1711 correct after perturbation; 1442/1711 correct before perturbation; 917 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p05.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.06)
-Test Accuracy: 37.44%
-F1 Score: 0.37
+Test Accuracy: 53.21%
+F1 Score: 0.53
 Confusion Matrix:
-[[ 825  859]
- [1256  441]]
+[[863 807]
+ [775 936]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.40      0.49      0.44      1684
-           1       0.34      0.26      0.29      1697
+       INACT       0.53      0.52      0.52      1670
+         ACT       0.54      0.55      0.54      1711
 
-    accuracy                           0.37      3381
-   macro avg       0.37      0.37      0.37      3381
-weighted avg       0.37      0.37      0.37      3381
+    accuracy                           0.53      3381
+   macro avg       0.53      0.53      0.53      3381
+weighted avg       0.53      0.53      0.53      3381
 
+INACT: 863/1670 correct after perturbation; 1128/1670 correct before perturbation; 893 predictions changed.
+ACT: 936/1711 correct after perturbation; 1442/1711 correct before perturbation; 976 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p06.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.07)
-Test Accuracy: 36.23%
-F1 Score: 0.36
+Test Accuracy: 51.11%
+F1 Score: 0.51
 Confusion Matrix:
-[[ 786  898]
- [1258  439]]
+[[850 820]
+ [833 878]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.38      0.47      0.42      1684
-           1       0.33      0.26      0.29      1697
+       INACT       0.51      0.51      0.51      1670
+         ACT       0.52      0.51      0.52      1711
 
-    accuracy                           0.36      3381
-   macro avg       0.36      0.36      0.36      3381
-weighted avg       0.36      0.36      0.36      3381
+    accuracy                           0.51      3381
+   macro avg       0.51      0.51      0.51      3381
+weighted avg       0.51      0.51      0.51      3381
 
+INACT: 850/1670 correct after perturbation; 1128/1670 correct before perturbation; 938 predictions changed.
+ACT: 878/1711 correct after perturbation; 1442/1711 correct before perturbation; 1036 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p07.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.08)
-Test Accuracy: 35.64%
-F1 Score: 0.35
+Test Accuracy: 49.45%
+F1 Score: 0.49
 Confusion Matrix:
-[[ 765  919]
- [1257  440]]
+[[849 821]
+ [888 823]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.38      0.45      0.41      1684
-           1       0.32      0.26      0.29      1697
+       INACT       0.49      0.51      0.50      1670
+         ACT       0.50      0.48      0.49      1711
 
-    accuracy                           0.36      3381
-   macro avg       0.35      0.36      0.35      3381
-weighted avg       0.35      0.36      0.35      3381
+    accuracy                           0.49      3381
+   macro avg       0.49      0.49      0.49      3381
+weighted avg       0.49      0.49      0.49      3381
 
+INACT: 849/1670 correct after perturbation; 1128/1670 correct before perturbation; 973 predictions changed.
+ACT: 823/1711 correct after perturbation; 1442/1711 correct before perturbation; 1093 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p08.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.09)
-Test Accuracy: 34.69%
-F1 Score: 0.34
+Test Accuracy: 48.18%
+F1 Score: 0.48
 Confusion Matrix:
-[[ 742  942]
- [1266  431]]
+[[856 814]
+ [938 773]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.37      0.44      0.40      1684
-           1       0.31      0.25      0.28      1697
+       INACT       0.48      0.51      0.49      1670
+         ACT       0.49      0.45      0.47      1711
 
-    accuracy                           0.35      3381
-   macro avg       0.34      0.35      0.34      3381
-weighted avg       0.34      0.35      0.34      3381
+    accuracy                           0.48      3381
+   macro avg       0.48      0.48      0.48      3381
+weighted avg       0.48      0.48      0.48      3381
 
+INACT: 856/1670 correct after perturbation; 1128/1670 correct before perturbation; 1012 predictions changed.
+ACT: 773/1711 correct after perturbation; 1442/1711 correct before perturbation; 1151 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p09.png
 Original shape: torch.Size([3381, 1, 1200]). Filtered shape: torch.Size([3381, 1, 1171])
 X_test_adv shape: torch.Size([3381, 1200, 1])
+X_test_adv_eval shape: torch.Size([3381, 1171, 1])
 
 RESULTS ON PERTURBED DATA AND GROUND TRUTH LABELS (eps_pct=0.1)
-Test Accuracy: 34.34%
-F1 Score: 0.34
+Test Accuracy: 47.00%
+F1 Score: 0.47
 Confusion Matrix:
-[[ 726  958]
- [1262  435]]
+[[852 818]
+ [974 737]]
 Classification Report:
               precision    recall  f1-score   support
 
-           0       0.37      0.43      0.40      1684
-           1       0.31      0.26      0.28      1697
+       INACT       0.47      0.51      0.49      1670
+         ACT       0.47      0.43      0.45      1711
 
-    accuracy                           0.34      3381
-   macro avg       0.34      0.34      0.34      3381
-weighted avg       0.34      0.34      0.34      3381
+    accuracy                           0.47      3381
+   macro avg       0.47      0.47      0.47      3381
+weighted avg       0.47      0.47      0.47      3381
 
-LSTM-FCN defended accuracy: 73.77%
-Best epsilon range percentage: 0.1 with defended LSTM-FCN accuracy: 34.34%
-Accuracies for all epsilons: [59.12, 50.37, 43.8, 41.41, 39.78, 38.3, 37.44, 36.23, 35.64, 34.69, 34.34]
-Accuracies for all epsilons: [73.77, 50.37, 43.8, 41.41, 39.78, 38.3, 37.44, 36.23, 35.64, 34.69, 34.34]
+INACT: 852/1670 correct after perturbation; 1128/1670 correct before perturbation; 1040 predictions changed.
+ACT: 737/1711 correct after perturbation; 1442/1711 correct before perturbation; 1193 predictions changed.
+Saved confusion matrix: /home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/defended_30/20261208T012042_612010Z/LSTMFCN_confMatrix_advData_eps_0p10.png
+LSTM-FCN defended accuracy: 76.01%
+Best epsilon range percentage: 0.1 with defended LSTM-FCN accuracy: 47.00%
+Accuracies for all epsilons: [76.01, 71.19, 65.84, 60.07, 56.88, 54.81, 53.21, 51.11, 49.45, 48.18, 47.0]

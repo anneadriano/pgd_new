@@ -8,7 +8,7 @@ import ast
 
 defense = 'undefended'  # Change this to the desired defense type
 
-save_path = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/compare_{defense}.png'
+save_path = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/plots/compare_{defense}.png'
 filepath_FCN = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/{defense}/calc_best_eps.log'
 filepath_LSTM = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/LSTM/{defense}/calc_best_eps.log'
 

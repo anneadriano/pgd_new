@@ -4,14 +4,17 @@ Test Data Shape: torch.Size([3381, 1200, 1])
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.0
+Loaded input from: /home/anne/scripts/IEEE_revisions/fgsm_new/surrogate_models/defended_db2/results_fcn/X_test_fcn.pt
+Saved output to: /home/anne/scripts/IEEE_revisions/pgd_new/adv_sample_gen/defended_db2/results_fcn/adv_samples0_fcn.pt
+Input matches saved output: True
 Saved adversarial samples for epsilon = 0.0.
-Test Accuracy: 87.52%
-F1 Score: 0.87
+Test Accuracy: 89.50%
+F1 Score: 0.89
 Confusion Matrix:
-[[1028  277]
- [ 145 1931]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 422
+[[1318  193]
+ [ 162 1708]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 355
 Correct to Misclassified: 0
 Misclassified to Correct: 0
 Samples with no change in classification: 3381
@@ -21,165 +24,165 @@ Samples with no change in classification: 3381
 
 Epsilon Percentage: 0.01
 Saved adversarial samples for epsilon = 0.01.
-Test Accuracy: 59.72%
-F1 Score: 0.59
+Test Accuracy: 51.79%
+F1 Score: 0.52
 Confusion Matrix:
-[[ 521  784]
- [ 578 1498]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 1362
-Correct to Misclassified: 940
+[[ 712  799]
+ [ 831 1039]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 1630
+Correct to Misclassified: 1275
 Misclassified to Correct: 0
-Samples with no change in classification: 2441
+Samples with no change in classification: 2106
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.02
 Saved adversarial samples for epsilon = 0.02.
-Test Accuracy: 42.03%
-F1 Score: 0.43
+Test Accuracy: 29.93%
+F1 Score: 0.30
 Confusion Matrix:
-[[ 444  861]
- [1099  977]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 1960
-Correct to Misclassified: 1538
+[[ 392 1119]
+ [1250  620]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 2369
+Correct to Misclassified: 2014
 Misclassified to Correct: 0
-Samples with no change in classification: 1843
+Samples with no change in classification: 1367
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.03
 Saved adversarial samples for epsilon = 0.03.
-Test Accuracy: 35.49%
-F1 Score: 0.36
+Test Accuracy: 22.83%
+F1 Score: 0.23
 Confusion Matrix:
-[[ 402  903]
- [1278  798]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2181
-Correct to Misclassified: 1759
+[[ 276 1235]
+ [1374  496]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 2609
+Correct to Misclassified: 2254
 Misclassified to Correct: 0
-Samples with no change in classification: 1622
+Samples with no change in classification: 1127
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.04
 Saved adversarial samples for epsilon = 0.04.
-Test Accuracy: 31.41%
-F1 Score: 0.32
+Test Accuracy: 18.07%
+F1 Score: 0.18
 Confusion Matrix:
-[[ 308  997]
- [1322  754]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2319
-Correct to Misclassified: 1897
+[[ 209 1302]
+ [1468  402]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 2770
+Correct to Misclassified: 2415
 Misclassified to Correct: 0
-Samples with no change in classification: 1484
+Samples with no change in classification: 966
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.05
 Saved adversarial samples for epsilon = 0.05.
-Test Accuracy: 28.33%
-F1 Score: 0.29
+Test Accuracy: 14.70%
+F1 Score: 0.15
 Confusion Matrix:
-[[ 222 1083]
- [1340  736]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2423
-Correct to Misclassified: 2001
+[[ 166 1345]
+ [1539  331]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 2884
+Correct to Misclassified: 2529
 Misclassified to Correct: 0
-Samples with no change in classification: 1380
+Samples with no change in classification: 852
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.06
 Saved adversarial samples for epsilon = 0.06.
-Test Accuracy: 26.23%
-F1 Score: 0.27
+Test Accuracy: 12.84%
+F1 Score: 0.13
 Confusion Matrix:
-[[ 162 1143]
- [1351  725]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2494
-Correct to Misclassified: 2072
+[[ 148 1363]
+ [1584  286]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 2947
+Correct to Misclassified: 2592
 Misclassified to Correct: 0
-Samples with no change in classification: 1309
+Samples with no change in classification: 789
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.07
 Saved adversarial samples for epsilon = 0.07.
-Test Accuracy: 24.73%
-F1 Score: 0.25
+Test Accuracy: 11.18%
+F1 Score: 0.11
 Confusion Matrix:
-[[ 119 1186]
- [1359  717]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2545
-Correct to Misclassified: 2123
+[[ 133 1378]
+ [1625  245]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 3003
+Correct to Misclassified: 2648
 Misclassified to Correct: 0
-Samples with no change in classification: 1258
+Samples with no change in classification: 733
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.08
 Saved adversarial samples for epsilon = 0.08.
-Test Accuracy: 23.63%
-F1 Score: 0.24
+Test Accuracy: 10.00%
+F1 Score: 0.10
 Confusion Matrix:
-[[  91 1214]
- [1368  708]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2582
-Correct to Misclassified: 2160
+[[ 119 1392]
+ [1651  219]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 3043
+Correct to Misclassified: 2688
 Misclassified to Correct: 0
-Samples with no change in classification: 1221
+Samples with no change in classification: 693
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.09
 Saved adversarial samples for epsilon = 0.09.
-Test Accuracy: 22.42%
-F1 Score: 0.23
+Test Accuracy: 8.67%
+F1 Score: 0.09
 Confusion Matrix:
-[[  64 1241]
- [1382  694]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2623
-Correct to Misclassified: 2201
+[[ 106 1405]
+ [1683  187]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 3088
+Correct to Misclassified: 2733
 Misclassified to Correct: 0
-Samples with no change in classification: 1180
+Samples with no change in classification: 648
 
 
 -----------------------------------------------------------------------
 
 Epsilon Percentage: 0.1
 Saved adversarial samples for epsilon = 0.1.
-Test Accuracy: 21.71%
-F1 Score: 0.22
+Test Accuracy: 7.93%
+F1 Score: 0.08
 Confusion Matrix:
-[[  53 1252]
- [1395  681]]
-Original misclassified samples: 422
-Adversarial misclassified samples: 2647
-Correct to Misclassified: 2225
+[[  99 1412]
+ [1701  169]]
+Original misclassified samples: 355
+Adversarial misclassified samples: 3113
+Correct to Misclassified: 2758
 Misclassified to Correct: 0
-Samples with no change in classification: 1156
+Samples with no change in classification: 623
 
 
 Total samples: 3381
 Epsilon Percentages:  [0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1]
-Adversarial Accuracies:  [0.88, 0.6, 0.42, 0.35, 0.31, 0.28, 0.26, 0.25, 0.24, 0.22, 0.22]
-Right to wrong:  [0, 940, 1538, 1759, 1897, 2001, 2072, 2123, 2160, 2201, 2225]
+Adversarial Accuracies:  [0.9, 0.52, 0.3, 0.23, 0.18, 0.15, 0.13, 0.11, 0.1, 0.09, 0.08]
+Right to wrong:  [0, 1275, 2014, 2254, 2415, 2529, 2592, 2648, 2688, 2733, 2758]
 Wrong to right:  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
-Same:  [3381, 2441, 1843, 1622, 1484, 1380, 1309, 1258, 1221, 1180, 1156]
+Same:  [3381, 2106, 1367, 1127, 966, 852, 789, 733, 693, 648, 623]

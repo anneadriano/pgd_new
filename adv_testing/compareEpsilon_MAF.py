@@ -5,19 +5,19 @@ import matplotlib.pyplot as plt
 import numpy as np
 import ast
 
-save_path = f'/home/anne/scripts/pgd/adv_testing/plots/compareAccs_MAF.png'
+save_path = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/plots/compareAccs_MAF.png'
 epsilons = np.arange(0.0, 0.11, 0.01)
 
 
 defense = 'defended_30'  # Change this to the desired defense type
 
-fp_FCN_30 = f'/home/anne/scripts/pgd/adv_testing/FCN/{defense}/calc_best_eps.log'
-fp_LSTM_30 = f'/home/anne/scripts/pgd/adv_testing/LSTM/{defense}/calc_best_eps.log'
+fp_FCN_30 = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/{defense}/calc_best_eps.log'
+fp_LSTM_30 = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/LSTM/{defense}/calc_best_eps.log'
 
 defense = 'defended_60'  # Change this to the desired defense type
 
-fp_FCN_60 = f'/home/anne/scripts/pgd/adv_testing/FCN/{defense}/calc_best_eps.log'
-fp_LSTM_60 = f'/home/anne/scripts/pgd/adv_testing/LSTM/{defense}/calc_best_eps.log'
+fp_FCN_60 = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/FCN/{defense}/calc_best_eps.log'
+fp_LSTM_60 = f'/home/anne/scripts/IEEE_revisions/pgd_new/adv_testing/LSTM/{defense}/calc_best_eps.log'
 
 paths = [fp_FCN_30, fp_FCN_60, fp_LSTM_30, fp_LSTM_60]
 
